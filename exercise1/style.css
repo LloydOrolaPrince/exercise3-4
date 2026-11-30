@@ -1,0 +1,88 @@
+body {
+   color : #090808;
+   font-family: 'Poppins', sans-serif;
+   font-size: 18px;
+}
+
+.container {
+   margin: auto;
+   margin-top: 50px;
+   margin-bottom: 50px;
+   margin-left: 25%;
+   margin-right: 25%;
+   padding: 20px;
+   border-radius: 15px; 
+   border: 1px solid #000;
+   background-color: rgba(250, 235, 215, 0.611);
+}
+
+.title{
+    text-transform: uppercase;
+}
+
+.center{
+     text-align: center;
+     font-weight: bold;
+     front-family: 'Poppins', sans-serif;
+}
+
+
+.name{
+    text-align: center;
+    color: #000000;
+}
+
+
+.BIOT{
+    text-align: center;
+    front-family: 'Poppins', sans-serif;
+    font-size: 20px;
+   
+}
+
+.hobby{
+    text-align: center;
+    font-style: bold;
+}
+
+.btn{
+    line-height: 2;
+    font-size: 15px;
+    border: 1px solid black;
+    border-radius: 4px;
+    font-weight: bold;
+
+}
+
+.btn-facebookie{
+    background-color: #0059fd;
+      color: #000;
+    
+}
+
+.btn-Facebookie:hover{
+     background-color: #1b59aa;
+      color: #030000;
+}
+
+.btn-Youtubene{
+    background-color: #d30505;
+    color: #000;
+    
+}
+
+.btn-Youtubene:hover{
+     background-color: #a31c1c;
+    color: #000;
+}
+
+.btn-taktak{
+    background-color: #0f0e11;
+    color: #dacece;
+    
+}
+
+.btn-taktak:hover{
+     background-color: #dacece;
+    color: #000;
+}

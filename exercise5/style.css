@@ -1,0 +1,114 @@
+body {
+    margin: 0;
+    color: #26332d;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+}
+
+header {
+    padding: 15px 0;
+}
+
+header .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo,
+nav a {
+    color: #285b46;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+.hero {
+    padding: 50px 0;
+    background-color: #e7f0e9;
+}
+
+.hero h1 {
+    color: #285b46;
+}
+
+section {
+    padding: 30px 0;
+}
+
+.activities {
+    background-color: #f7f5ef;
+}
+
+.activity-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.activity-card {
+    flex: 1 1 200px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    background-color: white;
+}
+
+form {
+    max-width: 400px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+}
+
+.button,
+button {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 16px;
+    border: 0;
+    background-color: #285b46;
+    color: white;
+    font: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+a:focus,
+input:focus,
+button:focus {
+    outline: 2px solid #d18a45;
+}
+
+footer {
+    padding: 12px;
+    background-color: #285b46;
+    color: white;
+    text-align: center;
+}
